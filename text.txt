@@ -1,0 +1,11 @@
+CotisoftProductos/
+├── src/
+│   ├── model/
+│   │   └── Producto.java
+│   ├── dao/
+│   │   ├── ProductoDAO.java
+│   │   └── ConexionBD.java
+│   └── view/
+│       └── Main.java
+├── script.sql
+└── README.md
